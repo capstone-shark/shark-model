@@ -1,0 +1,28 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pkl_memoize_py3/
+
+# --- 학습 산출물 / 캐시 (재학습 시 생성, 커밋 X) ---
+outputs/
+*.pkl
+*.log
+
+# --- 데이터셋 (대용량 + 사적 영상 — 레포 제외. README의 "데이터셋" 절 참조) ---
+2026dataset_1차/
+dataset/
+*.mp4
+*.avi
+
+# --- 사전학습 가중치 (다운로드 가능, 커밋 X) ---
+yolo*.pt
+*.pt
+
+# --- OS / 에디터 ---
+.DS_Store
+Thumbs.db
+*.lnk
+.vscode/
+.idea/

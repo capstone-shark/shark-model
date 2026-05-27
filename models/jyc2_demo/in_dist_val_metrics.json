@@ -1,0 +1,8 @@
+{
+  "in_dist_val_accuracy": 0.5945716709075488,
+  "in_dist_falling_recall": 0.5,
+  "in_dist_falling_precision": 0.32666666666666666,
+  "best_val_acc_during_train": 59.45716709075488,
+  "n_val_windows": 1179,
+  "note": "in-distribution holdout (random 10% sessions). 시연 환경 점수 상한 추정. 학습 데이터와 같은 분포에서 측정한 거라 LOPO보다 낙관적."
+}

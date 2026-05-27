@@ -1,0 +1,19 @@
+# === 핵심 학습/추론 파이프라인 (src/train.py, src/export_onnx.py) ===
+# torch는 CUDA 빌드 권장. 개발 환경: 2.7.1+cu118 / RTX 4060 Ti
+#   GPU: pip install torch --index-url https://download.pytorch.org/whl/cu118
+torch>=2.0
+numpy
+pandas
+scikit-learn
+matplotlib
+onnx
+onnxruntime
+
+# === 노트북 전용 추가 의존성 (notebooks/pose_and_fall_model_training.ipynb) ===
+torchinfo
+torchmetrics
+onnx-tool
+
+# === modules/helper_functions.py (TI 노트북 헬퍼) ===
+torchvision
+requests

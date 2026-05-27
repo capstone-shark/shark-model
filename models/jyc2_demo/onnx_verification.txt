@@ -1,0 +1,2 @@
+PyTorch vs ONNX max abs diff: 1.527951e-10
+Pass (< 1e-4): True
